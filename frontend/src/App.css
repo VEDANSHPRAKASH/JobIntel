@@ -1,0 +1,235 @@
+.app-shell {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 32px;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-mark {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--bg);
+  background: var(--accent);
+  padding: 6px 9px;
+  border-radius: 4px;
+  letter-spacing: 0.02em;
+}
+
+.brand h1 {
+  font-size: 19px;
+}
+
+.subtitle {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--text-dim);
+}
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 4px;
+}
+
+.tab {
+  background: transparent;
+  border: none;
+  color: var(--text-dim);
+  padding: 8px 14px;
+  border-radius: 4px;
+  font-size: 13.5px;
+  font-weight: 500;
+  transition: background 0.15s, color 0.15s;
+}
+
+.tab:hover { color: var(--text); }
+
+.tab-active {
+  background: var(--line);
+  color: var(--text);
+}
+
+.app-main {
+  flex: 1;
+  padding: 28px 32px 60px;
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.panel {
+  background: var(--bg-panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+}
+
+.panel + .panel { margin-top: 18px; }
+
+.panel-title {
+  font-size: 14px;
+  color: var(--text-dim);
+  margin: 0 0 14px;
+  font-weight: 500;
+}
+
+.grid-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.kpi {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  background: var(--bg-panel);
+}
+
+.kpi-label {
+  font-size: 12.5px;
+  color: var(--text-dim);
+  margin-bottom: 8px;
+}
+
+.kpi-value {
+  font-family: var(--mono);
+  font-size: 26px;
+  font-weight: 500;
+}
+
+.kpi-value.accent { color: var(--accent); }
+
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+@media (max-width: 900px) {
+  .grid-two { grid-template-columns: 1fr; }
+  .app-header { padding: 16px 18px; }
+  .app-main { padding: 20px 18px 48px; }
+}
+
+.btn {
+  background: var(--accent);
+  color: #17120a;
+  border: none;
+  border-radius: 4px;
+  padding: 9px 16px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.btn:hover { filter: brightness(1.08); }
+.btn:disabled { opacity: 0.5; cursor: default; }
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--text);
+  border-radius: 4px;
+  padding: 9px 16px;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+.btn-ghost:hover { border-color: var(--text-dim); }
+
+input[type="text"], textarea, select {
+  background: var(--bg);
+  border: 1px solid var(--line);
+  color: var(--text);
+  border-radius: 4px;
+  padding: 9px 11px;
+  font-family: var(--sans);
+  font-size: 13.5px;
+  width: 100%;
+}
+textarea { resize: vertical; min-height: 140px; font-family: var(--mono); }
+
+.job-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.job-row:last-child { border-bottom: none; }
+
+.job-title { font-weight: 600; font-size: 14.5px; }
+.job-meta { color: var(--text-dim); font-size: 12.5px; margin-top: 3px; }
+
+.tag {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-dim);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 2px 6px;
+  margin: 3px 5px 0 0;
+}
+
+.tag-match { color: var(--data-b); border-color: var(--data-b); }
+.tag-missing { color: var(--data-d); border-color: var(--data-d); }
+
+.score-pill {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.filters-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+.filters-row input, .filters-row select { width: auto; min-width: 160px; }
+
+.empty-state {
+  color: var(--text-dim);
+  font-size: 13.5px;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.qa-answer {
+  white-space: pre-wrap;
+  line-height: 1.65;
+  font-size: 14px;
+}
+
+.qa-mode {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text-dim);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 2px 7px;
+  margin-bottom: 12px;
+}
