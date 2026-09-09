@@ -199,16 +199,3 @@ gray area against LinkedIn's terms of service and breaks every time their markup
 RemoteOK and Arbeitnow both publish free, key-free JSON APIs specifically for this kind of
 use — same idea (aggregate job postings), cleaner execution.
 
-## Suggested resume bullets
-
-- Built **JobIntel**, a full-stack job-market intelligence platform (FastAPI + React) ingesting
-  live postings from multiple public job-board APIs through a resilient, checkpointed pipeline
-  with an adaptive rate limiter and circuit breaker.
-- Designed a hybrid 3-layer skill-extraction engine (source tags → regex taxonomy → semantic
-  embedding fallback) and a weak-supervised role classifier (TF-IDF + Logistic Regression)
-  trained on scraped postings.
-- Implemented a semantic resume-to-job matcher (sentence embeddings + FAISS cosine similarity)
-  that ranks postings and surfaces concrete matched/missing skill gaps.
-- Built a retrieval-augmented market Q&A feature (FAISS retrieval + Claude API synthesis, with
-  a dependency-free extractive fallback) letting users ask free-text questions about current
-  job-market demand grounded in real postings.
