@@ -1,10 +1,3 @@
-"""
-Trains RoleClassifier on whatever's currently in the jobs table, using
-weak_label() as ground truth. Run periodically as more data accumulates:
-
-    cd backend
-    python -m scripts.train_role_classifier
-"""
 import sys
 from pathlib import Path
 
